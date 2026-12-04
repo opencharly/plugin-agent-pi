@@ -40,7 +40,7 @@ charly agent runtime status pi --class agent-runtime
 - `candy/plugin-agent-pi/charly.yml` — the `plugin-agent-pi:` candy entity
   (`plugin:`, `require:`, `plan:` check).
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
