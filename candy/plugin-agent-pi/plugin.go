@@ -69,7 +69,7 @@ func encodePi(definition string, value any) ([]byte, error) {
 func NewProvider() pb.ProviderServer { return &provider{} }
 
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta("2026.199.1330", []sdk.ProvidedCapability{{Class: "agent-runtime", Word: "pi"}}, schemaFS)
+	return sdk.NewMeta([]sdk.ProvidedCapability{{Class: "agent-runtime", Word: "pi"}}, schemaFS)
 }
 
 type provider struct{ pb.UnimplementedProviderServer }
